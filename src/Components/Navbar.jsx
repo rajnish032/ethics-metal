@@ -89,7 +89,7 @@ const Navbar = () => {
   return (
     <>
       {/* Top Bar */}
-      <div className="hidden md:block fixed top-0 left-0 right-0 z-[60] h-10 bg-[#190a6f] border-b border-white/10">
+      <div className="fixed top-0 left-0 right-0 z-[60] h-10 bg-[#190a6f] border-b border-white/10">
         <div className="max-w-7xl mx-auto h-full px-6 flex items-center justify-between text-sm text-[#C9CDD4]">
           <div className="flex items-center gap-6">
             <a
